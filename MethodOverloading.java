@@ -11,7 +11,7 @@ class Calculator{
 }
 
 class MethodOverloading {
-    public static void main(strings[] args) {
+    public static void main(String[] args) {
         Calculator c = new Calculator();
         int r = c.add(5,4);
         int s = c.add(4,5,6);

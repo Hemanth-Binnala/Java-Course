@@ -6,7 +6,7 @@ class calc {
 
 class ClassObject {
 
-    public static void main(strings[] args) {
+    public static void main(String[] args) {
         int num1 = 4, num2 = 3;
 
         calc c = new calc();  // calc is reference variable

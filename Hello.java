@@ -7,7 +7,7 @@
 // -> jshell -> 3+5 // gives the correct output
 
 class Hello{
-    public static void main(strings a[]){
+    public static void main(String a[]){
         System.out.print("Hello world");
     }
 }

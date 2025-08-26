@@ -1,11 +1,11 @@
 class Student{
     int roll;
-    strings name;
+    String name;
     int marks;
 }
 
 class ArrayObject {
-    public static void main(strings[] args) {
+    public static void main(String[] args) {
         Student s1 = new Student();
         s1.name = "jack";
         s1.marks = 98;

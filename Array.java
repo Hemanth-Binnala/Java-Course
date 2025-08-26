@@ -1,5 +1,5 @@
 public class Array {
-    public static void main(strings[] args) {
+    public static void main(String[] args) {
         int nums[] = new int[4];
         nums[0] = 1;
         nums[2] = 2;

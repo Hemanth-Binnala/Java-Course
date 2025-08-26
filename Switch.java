@@ -1,5 +1,5 @@
 public class Switch {
-    public static void main(strings[] args) {
+    public static void main(String[] args) {
         int a = 4;
 
         switch(a){

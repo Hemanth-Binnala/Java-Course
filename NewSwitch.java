@@ -1,9 +1,9 @@
 class NewSwitch {
-    public static void main(strings[] args) {
+    public static void main(String[] args) {
         // String day = "Monday";
         // String day = "tuesday";
-        strings day = "saturday";
-        strings result = "";
+        String day = "saturday";
+        String result = "";
 
         // switch(day){
         //     case "saturday","sunday" -> result = "8am";

@@ -1,5 +1,5 @@
 class Literals{
-    public static void main(strings[] args) {
+    public static void main(String[] args) {
         int num1 = 0b101;
         System.out.println(num1);
         int num2 = 0x7E;
